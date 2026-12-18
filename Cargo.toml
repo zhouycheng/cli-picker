@@ -1,0 +1,10 @@
+[package]
+name = "cli-picker"
+version = "0.1.0"
+edition = "2024"
+description = "Browse, filter, group, and launch local command-line tools from a terminal picker."
+license = "MIT"
+repository = "https://github.com/zhouycheng/cli-picker"
+
+[dependencies]
+rusqlite = "0.41.1"
