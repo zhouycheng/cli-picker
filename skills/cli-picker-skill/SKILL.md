@@ -33,6 +33,6 @@ description: Finds local commands with cli-picker when the user wants to browse 
 - `cli-picker group add AI codex kimi` 创建分组或追加成员。一个命令可以加入多个组。
 - `cli-picker group remove AI kimi` 仅移除该组成员。移除最后一名成员后分组消失。
 - `cli-picker hide curl` 和 `cli-picker unhide curl` 对所有同名路径生效。
-- `cli-picker only git gh` 替换整个只显示名单。追加时合并原有条目。空参数 `cli-picker only` 会清空该限制。
+- `cli-picker only git gh` 将只显示名单设为指定命令。空参数 `cli-picker only` 会清空该限制。
 
 扫描来源文件位于 `${XDG_CONFIG_HOME:-$HOME/.config}/cli-picker/sources`。每行一个来源，按优先级排列，支持整行 `#` 注释。文件存在时整体替代默认配置。首次追加目录时保留默认的 `path`、`user`、`cargo`、`homebrew` 四行，再按需加入 `go`、`pnpm`、绝对路径或 `~/` 开头的目录。修改后用 `cli-picker list` 核对目标命令和路径。
